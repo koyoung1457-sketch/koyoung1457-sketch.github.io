@@ -6,4 +6,4 @@ document.addEventListener("DOMContentLoaded", function() {
 
 function sayHello() {
     alert("Hello, World!");
-}
+}wq
