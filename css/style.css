@@ -1,0 +1,10 @@
+#justSimplButton {
+    background-color: #444444;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 12px 24px;
+    cursor: pointer;
+}
