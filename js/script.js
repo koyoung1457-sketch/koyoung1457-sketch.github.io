@@ -5,5 +5,5 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 function sayHello() {
-    alert("Hello, World!");
+    alert("서프라이즈(?)!");
 }

@@ -1,4 +1,4 @@
-#justSimplButton {
+#justSimpleButton {
     background-color: #444444;
     color: white;
 
@@ -7,4 +7,21 @@
 
     padding: 12px 24px;
     cursor: pointer;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    padding: 20px 40px;
+}
+.navbar a {
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: skyblue;
 }
