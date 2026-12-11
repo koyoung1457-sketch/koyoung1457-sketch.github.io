@@ -1,9 +1,16 @@
-document.addEventListener("DOMContentLoaded", function() {
-    const button = document.getElementById("justSimpleButton");
+document.addEventListener("DOMContentLoaded", () => {
+  const sections = [...document.querySelectorAll("main section[id]")];
+  const links = [...document.querySelectorAll(".nav-link")];
 
-    button.addEventListener("click", sayHello);
+  const updateActiveLink = () => {
+    const current = sections.reduce((active, section) => {
+      return section.getBoundingClientRect().top <= 150 ? section : active;
+    }, sections[0]);
+    links.forEach(link => {
+      link.classList.toggle("active", link.getAttribute("href") === `#${current.id}`);
+    });
+  };
+
+  window.addEventListener("scroll", updateActiveLink, { passive: true });
+  updateActiveLink();
 });
-
-function sayHello() {
-    alert("서프라이즈(?)!");
-}

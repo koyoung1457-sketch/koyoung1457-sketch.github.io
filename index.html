@@ -1,20 +1,76 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <title>My Website</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="코영의 공간 — 블로그와 작업물을 모아둔 개인 웹사이트입니다.">
+  <title>코영의 공간 — KOYOUNG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <a href="/" class="logo">KOYOUNG</a>
-        <a href="/aboutme/">About Me</a>
-        <a href="/">Programs</a>
-        <a href="https://github.com/koyoung1457-sketch">Websites</a>
-    </nav>
-	<h1>코영의 웹사이트!</h1><br>
-    <p>안녕하세요!</p>
-    <button id="justSimpleButton">그저 평범한 버튼(테스트 용)</button>
+  <div class="page-shell">
+    <header class="navbar">
+      <a class="logo" href="/" aria-label="코영 홈"><span class="logo-mark">K</span><span>KOYOUNG<span class="logo-dot">.</span></span></a>
+      <nav class="nav-links" aria-label="주 메뉴">
+        <a class="nav-link active" href="#home">홈</a>
+        <a class="nav-link" href="#about">소개</a>
+        <a class="nav-link" href="#links">바로가기</a>
+      </nav>
+      <a class="nav-cta" href="https://github.com/koyoung1457-sketch" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> PERSONAL SPACE <span class="eyebrow-line"></span> 2026</p>
+          <h1 id="hero-title">안녕하세요,<br>코영의 <span class="accent">공간</span>입니다<span class="period">.</span></h1>
+          <p class="hero-description">생각과 기록, 그리고 제가 만든 것들을<br class="desktop-break"> 한곳에 모아두는 작은 웹사이트예요.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#links">둘러보기 <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://blog.naver.com/koyoung1457" target="_blank" rel="noopener noreferrer">블로그 읽기 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-mark">✳</span><span>천천히 만들고, 꾸준히 기록합니다.</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="sun-glow"></div><div class="hero-sun"></div>
+          <div class="art-cross cross-one">＋</div><div class="art-cross cross-two">＋</div>
+          <div class="art-label label-top">SEOUL, KR <span>37°33' N</span></div>
+          <div class="art-label label-bottom"><span class="label-index">01 / 03</span><span>MADE OF CURIOSITY</span></div>
+          <div class="art-grid"></div>
+        </div>
+        <div class="hero-index"><span>01</span><span class="index-rule"></span><span>03</span></div>
+      </section>
+
+      <section class="intro section-block" id="about">
+        <div class="section-kicker"><span>01</span><span class="kicker-rule"></span><span>ABOUT</span></div>
+        <div class="intro-content"><h2>반가워요<span class="accent">.</span></h2><p>저는 <strong>코영</strong>입니다. 이곳은 제 관심사와 작업을 차곡차곡 담아가는 개인 공간이에요. 아래 링크에서 블로그의 기록과 GitHub의 프로젝트를 만나보세요.</p></div>
+        <div class="intro-aside"><span class="aside-star">✳</span><span>CURIOUS<br>BY NATURE</span></div>
+      </section>
+
+      <section class="links-section section-block" id="links">
+        <div class="section-heading"><div><div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>FIND ME</span></div><h2>다른 곳에서<br>만나요<span class="accent">.</span></h2></div><p>더 많은 기록과 작업은<br>아래에서 확인할 수 있어요.</p></div>
+        <div class="link-cards">
+          <a class="link-card blog-card" href="https://blog.naver.com/koyoung1457" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="card-icon blog-icon">N</span><span class="card-number">01</span></div>
+            <div class="card-copy"><span class="card-label">NOVELS & STORIES</span><h3>네이버 블로그</h3><p>내가 쓴 소설이 있는 곳</p></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link-card github-card" href="https://github.com/koyoung1457-sketch" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="card-icon github-icon" aria-hidden="true">⌘</span><span class="card-number">02</span></div>
+            <div class="card-copy"><span class="card-label">CODE & PROJECTS</span><h3>GitHub</h3><p>만든 것과 실험을 모아둔 곳</p></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="logo footer-logo" href="#home"><span class="logo-mark">K</span><span>KOYOUNG<span class="logo-dot">.</span></span></a><span class="footer-copy">A LITTLE CORNER OF THE INTERNET</span><a class="back-top" href="#home">맨 위로 ↑</a></footer>
+  </div>
 </body>
 </html>
